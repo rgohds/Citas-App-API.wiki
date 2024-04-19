@@ -28,5 +28,5 @@ La solución ha sido dividida en 2, una enfocada en el front end (web) [CitasApp
 - [Configuración](https://github.com/rgohds/Citas-App-API/wiki/Configuraci%C3%B3n)
 - [Uso](https://github.com/rgohds/Citas-App-API/wiki/Uso)
 - [Contribución](https://github.com/rgohds/Citas-App-API/wiki/Contribuci%C3%B3n)
-- [Roadmap](https://github.com/rgohds/Citas-App-API#roadmap)
+- [Roadmap](https://github.com/rgohds/Citas-App-API/wiki/Roadmap)
 
