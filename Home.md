@@ -24,7 +24,7 @@ La solución ha sido dividida en 2, una enfocada en el front end (web) [CitasApp
 ## Tabla de Contenidos
 
 - [Requerimientos](https://github.com/rgohds/Citas-App-API/wiki/Requerimientos)
-- [Instalación](https://github.com/rgohds/Citas-App-API#instalaci%C3%B3n)
+- [Instalación](https://github.com/rgohds/Citas-App-API/wiki/Instalaci%C3%B3n)
 - [Configuración](https://github.com/rgohds/Citas-App-API#configuraci%C3%B3n)
 - [Uso](https://github.com/rgohds/Citas-App-API#uso)
 - [Contribución](https://github.com/rgohds/Citas-App-API#contribuci%C3%B3n)
